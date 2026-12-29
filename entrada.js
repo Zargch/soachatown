@@ -1,0 +1,1 @@
+const o=globalThis.document?.querySelector?.("#loading");let e=!o||!!o.classList?.contains("visto"),t;const s=e?Promise.resolve():new Promise(o=>{t=o});if(!e)globalThis.addEventListener("juego-listo",()=>{e=true;t()},{once:true});export const yaEntro=()=>e;export const alEntrar=()=>s;

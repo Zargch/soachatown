@@ -1,0 +1,1 @@
+export const techos={anotar:null,avisa:false};

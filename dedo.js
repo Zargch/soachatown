@@ -1,0 +1,1 @@
+export function seguirDedo(e,t,o){try{e.setPointerCapture(t)}catch{const e=r=>{if(r.pointerId!==t)return;for(const t of["pointerup","pointercancel"])globalThis.removeEventListener(t,e,true);o?.(r)};for(const t of["pointerup","pointercancel"])globalThis.addEventListener(t,e,true)}}

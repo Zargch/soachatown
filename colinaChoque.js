@@ -1,0 +1,1 @@
+import{estilosCierre as o}from"./colina.js";const{hypot:t,atan2:r}=Math;export function chocarCierre(a,[c,n,s,e,i]){const f=t(e-n,i-s)||1,{s:h,r:p}=o[c],l=h?p?-.48:-.15:0,m=(e-n)/f,j=(i-s)/f;a((n+e)/2+j*l,(s+i)/2-m*l,f,h?p?1.07:.9:.3,r(i-s,e-n),0,false)}

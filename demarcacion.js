@@ -1,0 +1,1 @@
+export function numeroCarriles(r,n){return n&&r>=3?Math.max(2,Math.round(2*r/3.52)):1}

@@ -1,0 +1,1 @@
+export function perfiles(t){const e=/Android.*Chrome\//.test(t?.userAgent||"");return t=>t.mapping==="standard"||e&&t.buttons.length>=16&&t.axes.length>=4}

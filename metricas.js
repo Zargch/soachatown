@@ -1,0 +1,1 @@
+import{tr as e,region as o}from"./idioma.js";export function resumenCarga(i,n,r=performance.memory){const t=r?.usedJSHeapSize;const a=n>0?e("Hilo principal {n} ms",{n:(i/n).toFixed(1).replace(".",o==="es-CO"?",":".")}):"";const m=Number.isFinite(t)&&t>0?"JS ≈ "+Math.round(t/1048576)+" MiB":"";return[a,m].filter(Boolean).join(" · ")}

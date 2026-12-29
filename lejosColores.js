@@ -1,0 +1,1 @@
+export const selloColores="07e83161";

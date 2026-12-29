@@ -1,0 +1,1 @@
+import{sectorUrbano as a}from"./urbana.js";import{sectoresNorte as n}from"./extensionNorte.js";export function enMapa(o,t){const r=Math.round(o/256),e=Math.round((t+115)/256);return a(r,e)||!!globalThis.mapaCompleto&&(Math.abs(r)<=11&&Math.abs(e)<=11||n.has(r+"_"+e))}export function interiorMapa(a,n,o=3){return enMapa(a-o,n-o)&&enMapa(a+o,n-o)&&enMapa(a-o,n+o)&&enMapa(a+o,n+o)}

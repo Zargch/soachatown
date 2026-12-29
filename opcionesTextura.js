@@ -1,0 +1,1 @@
+export function sinOpcionesRepetidas(e,t){const o=new Map,n=e.pixelStorei.bind(e);e.pixelStorei=(e,t)=>{t=Number(t);if(o.get(e)!==t){o.set(e,t);n(e,t)}};for(const e of["webglcontextlost","webglcontextrestored"])t.addEventListener(e,()=>o.clear(),true)}

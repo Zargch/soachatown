@@ -1,0 +1,1 @@
+import{construir as e}from"./geometria.js";self.onmessage=({data:f})=>{try{const s=e(...f);self.postMessage({m:s},s.flatMap(e=>[e.p.buffer,e.n.buffer,e.c.buffer,e.i.buffer]))}catch(e){self.postMessage({error:String(e)})}};

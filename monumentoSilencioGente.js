@@ -1,0 +1,1 @@
+import{aMundo as o}from"./monumentoSilencioDatos.js";const e=(e,t,m,r,n)=>{const[a,u]=o(e,t),[c,i]=o(m,r);return{x:a,z:u,a:Math.atan2(c-a,i-u),modelo:n}};export const genteSilencio=[e(1.6,-7.2,1.2,-30,"mujer07"),e(.3,-7.4,.8,-30,"hombre17"),e(10.5,3.4,0,0,"mujer05"),e(-3.6,8.2,0,0,"hombre07"),{x:2283.7,z:6122,a:0,modelo:"mujer14",ruta:[2283.7,6122,2280,6110.4]}];
