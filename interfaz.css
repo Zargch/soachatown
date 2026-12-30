@@ -244,6 +244,7 @@ body #vendedor button{border-radius:3px;background:var(--lime);color:var(--tinta
 
 /* Créditos de la portada y de la pausa */
 body .autor .quien{font:500 14px/1.45 var(--rotulo);color:var(--tenue)}body .autor .quien b{font:700 19px/1.2 var(--rotulo);color:var(--papel)}body .autor .quien a{display:inline}body .autor{flex-wrap:nowrap;align-items:flex-start}
+body .estudio{display:block;flex:none;width:auto;height:48px}body #portada .estudio{position:absolute;inset:auto 22px 20px auto;height:clamp(40px,min(9vh,9vw),72px);object-fit:contain;filter:drop-shadow(0 1px 2px #15102b) drop-shadow(0 0 9px #15102b)}body #panel>.estudio{order:4;align-self:flex-start;justify-self:start;margin:14px 0 0}
 
 /* ---- Mapa: secciones, avance y lista de misiones ---- */
 .secciones{display:flex;flex:none;align-items:center;gap:0;margin:0 0 10px;border-radius:3px;overflow:hidden;background:var(--tinta)}
