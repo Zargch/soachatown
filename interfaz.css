@@ -241,3 +241,31 @@ body #vendedor{left:50%;bottom:calc(var(--bot) + 122px);transform:translateX(-50
 body #vendedor b{font:700 18px/1.1 var(--rotulo)}body #vendedor p{margin:4px 0 9px}body #vendedor .subtitulo{font-style:normal}body #vendedor p [lang=es]{font-size:.88em;opacity:.7}
 body #vendedor button{border-radius:3px;background:var(--lime);color:var(--tinta);font:700 15px/1.2 var(--rotulo);padding:8px 13px}body #vendedor button:disabled{background:var(--gris);color:#ffffff8c}
 @media(pointer:coarse),(max-width:730px){body #vendedor{font-size:12.5px;bottom:calc(var(--bot) + 128px);padding:9px 12px}body #vendedor .solo-teclas{display:none}}
+
+/* Créditos de la portada y de la pausa */
+body .autor .quien{font:500 14px/1.45 var(--rotulo);color:var(--tenue)}body .autor .quien b{font:700 19px/1.2 var(--rotulo);color:var(--papel)}body .autor .quien a{display:inline}body .autor{flex-wrap:nowrap;align-items:flex-start}
+
+/* ---- Mapa: secciones, avance y lista de misiones ---- */
+.secciones{display:flex;flex:none;align-items:center;gap:0;margin:0 0 10px;border-radius:3px;overflow:hidden;background:var(--tinta)}
+.secciones button{flex:1;padding:11px 10px;font:700 16px var(--rotulo);color:var(--tenue);background:transparent;border-radius:0}
+.secciones button[aria-pressed=true]{background:var(--papel);color:var(--tinta)}
+.avance{margin:10px 0 0;padding:10px 12px;background:var(--tinta);border-left:5px solid #a77bff;border-radius:3px}
+.avance[hidden]{display:none}.avance b{display:block;font:700 16px/1.2 var(--rotulo)}.avance small{color:var(--tenue);font-size:13px}
+.avance span{display:block;height:6px;margin-top:7px;background:#ffffff1c;border-radius:2px;overflow:hidden}.avance i{display:block;height:100%;background:#a77bff}
+body #paradas h3{margin:14px 0 2px;font:700 15px/1.2 var(--rotulo);color:var(--lime);display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+body #paradas h3 small{color:#ffb3c0;font-size:13px;margin:0;max-width:none}
+body #paradas.lista-misiones button span{background:#6b3fd0;color:#fff;box-shadow:0 0 0 2px #cdb2ff}
+body #paradas.lista-misiones button:disabled{opacity:.5;cursor:default}body #paradas.lista-misiones button:disabled span{background:var(--tinta);box-shadow:none}
+body #paradas.lista-misiones button.activa span{background:#1aa38f;box-shadow:0 0 0 2px #64f5e0}
+body #paradas.lista-misiones button.elegida{background:var(--alza)}
+body #barrio .puntosAtlas .pin.encargo{font-size:0}body #atlas[data-escala=ciudad] .pin.encargo:before{border-radius:3px;transform:rotate(45deg);background:#8b55f0;border-color:#fff}
+/* ---- Llamada entrante y cartel de misión cumplida ---- */
+#llamada{position:absolute;left:50%;bottom:calc(var(--bot) + 90px);transform:translateX(-50%);width:min(400px,84vw);box-sizing:border-box;padding:12px 15px;background:var(--placa);border-left:6px solid #a77bff;border-radius:4px;box-shadow:0 10px 26px #0007;pointer-events:auto;color:var(--papel)}
+#llamada[hidden],#logro[hidden]{display:none}#llamada small{color:#cdb2ff;font:600 13px var(--rotulo)}#llamada b{display:block;font:700 19px/1.15 var(--rotulo)}#llamada p{margin:5px 0 10px;font-size:15px;line-height:1.35}
+#llamada div{display:flex;gap:8px;justify-content:flex-end}#llamada button{padding:10px 14px;border-radius:3px;background:var(--alza);color:var(--papel);font:600 15px var(--rotulo)}#llamada button.si{background:#a77bff;color:var(--tinta)}
+#logro{position:absolute;left:50%;top:24%;transform:translateX(-50%);min-width:min(420px,80vw);box-sizing:border-box;padding:16px 26px;text-align:center;background:linear-gradient(90deg,#15102b00,#15102be8 18% 82%,#15102b00);pointer-events:none;color:var(--papel);animation:logro .35s ease-out}
+#logro small{display:block;color:var(--lime);font:700 17px var(--rotulo)}#logro b{display:block;font:800 clamp(26px,4.4vw,44px)/1.05 var(--rotulo);margin:2px 0 6px}#logro span{display:block;font:600 16px/1.4 var(--rotulo)}
+@keyframes logro{from{opacity:0;transform:translateX(-50%) scale(1.12)}}
+@media(prefers-reduced-motion:reduce){#logro{animation:none}}
+@media(pointer:coarse),(max-width:730px){#llamada{bottom:calc(var(--bot) + 150px);font-size:13px}#logro{top:18%}#logro span{font-size:14px}}
+@media(pointer:coarse) and (max-height:480px){#llamada{bottom:auto;top:calc(var(--top) + 8px)}}
