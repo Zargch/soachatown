@@ -286,7 +286,7 @@ body #barrio .puntosAtlas .pin.encargo{font-size:0}body #atlas[data-escala=ciuda
 @keyframes rodar{to{transform:rotate(360deg)}}@keyframes hueco{50%{transform:translateY(1.2px)}}@keyframes via{to{background-position:-36px 100%}}@keyframes cruzar{from{left:-34%}to{left:104%}}
 #busCarga{order:1;position:relative;flex:none;height:88px;margin-top:16px;overflow:hidden;background:repeating-linear-gradient(90deg,var(--lime) 0 20px,transparent 20px 36px) 0 100%/36px 3px repeat-x;animation:via .5s linear infinite}
 #busCarga>div{position:absolute;left:0;bottom:5px;width:118px;will-change:left,transform}#busCarga b{display:block;margin-bottom:1px;text-align:center;font:700 19px/1 var(--rotulo);color:var(--papel);font-variant-numeric:tabular-nums}
-#busCarga svg{display:block;width:100%;height:auto;overflow:visible}#busCarga .caja{animation:hueco .42s ease-in-out infinite}#busCarga .llanta{animation:rodar .55s linear infinite}
+#busCarga svg{display:block;stroke:none;width:100%;height:auto;overflow:visible}#busCarga .caja{animation:hueco .42s ease-in-out infinite}#busCarga .llanta{animation:rodar .55s linear infinite}
 #track[hidden]~#busCarga{display:none}#loading.visto #busCarga b{visibility:hidden}#loading.visto #busCarga>div{animation:cruzar 3.2s linear infinite}
 @media(max-height:480px){#busCarga{height:65px;margin-top:4px}#busCarga>div{width:84px}#busCarga b{font-size:15px}}
 @media(prefers-reduced-motion:reduce){#busCarga,#busCarga *,body #portada .estudio{animation:none!important}}
