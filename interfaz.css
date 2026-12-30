@@ -167,8 +167,8 @@ body #paradas button.actual{background:var(--alza);border-radius:0;color:var(--p
 body :is(.accionesAtlas button,#luz,.controlesAtlas button,.fichaAtlas button,.verMarca){border-radius:3px;background:var(--alza);font:600 15px var(--rotulo)}
 body .controlesAtlas button{font-size:20px;width:38px;height:38px}body .verMarca{color:var(--papel)}
 body .fichaAtlas{border:0;border-left:6px solid var(--lime);border-radius:3px;background:var(--papel);color:var(--tinta)}body .fichaAtlas small{color:#5d5480}
-body .fichaAtlas b{font:700 17px/1.15 var(--rotulo)}body .fichaAtlas button{color:var(--papel)}body .fichaAtlas button:nth-of-type(2){background:var(--lime);color:var(--tinta)}
-body .fichaAtlas>button:last-child{background:transparent;color:var(--tinta)}
+body .fichaAtlas b{font:700 17px/1.15 var(--rotulo)}body .fichaAtlas button{color:var(--papel)}body .fichaAtlas button:nth-of-type(2){background:var(--lime)!important;color:var(--tinta)}
+body .fichaAtlas>button:last-child{background:transparent!important;color:var(--tinta)}
 body .puntosAtlas .pin{background:var(--lime);color:var(--tinta);border-color:var(--tinta)}body #atlas[data-escala=ciudad] .pin{background:transparent}
 body #atlas[data-escala=ciudad] .pin:before{transform:none;border-radius:50%;width:12px;height:12px;border:3px solid var(--lime);background:var(--papel);box-shadow:0 0 0 2px var(--tinta)}
 body .cursorAtlas{border-color:var(--lime)}body :is(.estadoAtlas,.viaAtlas){border-radius:3px;background:var(--placa)}
@@ -244,7 +244,7 @@ body #vendedor button{border-radius:3px;background:var(--lime);color:var(--tinta
 
 /* Créditos de la portada y de la pausa */
 body .autor .quien{font:500 14px/1.45 var(--rotulo);color:var(--tenue)}body .autor .quien b{font:700 19px/1.2 var(--rotulo);color:var(--papel)}body .autor .quien a{display:inline}body .autor{flex-wrap:nowrap;align-items:flex-start}
-body .estudio{display:block;flex:none;width:auto;height:48px}body #portada .estudio{position:absolute;inset:auto 22px 20px auto;height:clamp(40px,min(9vh,9vw),72px);object-fit:contain;filter:drop-shadow(0 1px 2px #15102b) drop-shadow(0 0 9px #15102b)}body #panel>.estudio{order:4;align-self:flex-start;justify-self:start;margin:14px 0 0}
+body .estudio{display:block;flex:none;width:auto;height:48px}body #portada .estudio{position:absolute;inset:auto 22px 20px auto;height:clamp(52px,min(11vh,13vw),92px);object-fit:contain;animation:firma .9s .25s cubic-bezier(.2,.8,.3,1) both;filter:drop-shadow(0 1px 2px #15102b) drop-shadow(0 0 9px #15102b)}body #panel>.estudio{order:4;align-self:flex-start;justify-self:start;margin:14px 0 0}
 
 /* ---- Mapa: secciones, avance y lista de misiones ---- */
 .secciones{display:flex;flex:none;align-items:center;gap:0;margin:0 0 10px;border-radius:3px;overflow:hidden;background:var(--tinta)}
@@ -270,3 +270,24 @@ body #barrio .puntosAtlas .pin.encargo{font-size:0}body #atlas[data-escala=ciuda
 @media(prefers-reduced-motion:reduce){#logro{animation:none}}
 @media(pointer:coarse),(max-width:730px){#llamada{bottom:calc(var(--bot) + 150px);font-size:13px}#logro{top:18%}#logro span{font-size:14px}}
 @media(pointer:coarse) and (max-height:480px){#llamada{bottom:auto;top:calc(var(--top) + 8px)}}
+/* ---- Mapa: el más cercano de cada clase ---- */
+.filtrosAtlas{display:flex;flex:none;gap:7px;overflow-x:auto;margin:9px 0 0;padding:0 0 6px;scrollbar-width:thin;scrollbar-color:#6b5f9c transparent;overscroll-behavior:contain}
+.filtrosAtlas[hidden]{display:none}
+.filtrosAtlas button{flex:none;display:flex;align-items:center;gap:7px;min-height:44px;padding:6px 11px 6px 8px;border-radius:3px;background:var(--tinta);color:var(--papel);font:600 14px/1.1 var(--rotulo)}
+.filtrosAtlas i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;color:var(--tinta);font:700 13px/1 system-ui}
+.filtrosAtlas small{color:var(--tenue);font-size:12px;font-weight:500}
+.filtrosAtlas button[aria-pressed=true]{background:var(--papel);color:var(--tinta)}.filtrosAtlas button[aria-pressed=true] small{color:#4b4468}
+/* ---- Pausa: sensibilidad de la cámara ---- */
+.nivel{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin:4px 0 18px;font:600 16px var(--rotulo)}
+.nivel output{color:var(--papel);font-variant-numeric:tabular-nums}.nivel input{grid-column:1/-1;width:100%;min-height:36px;margin:0;accent-color:var(--lime)}
+.nivel div{grid-column:1/-1;display:flex;justify-content:space-between;color:var(--tenue);font-size:13px}
+/* ---- Carga: la buseta que lleva el porcentaje ---- */
+@keyframes firma{from{opacity:0;transform:translateY(14px)}}
+@keyframes rodar{to{transform:rotate(360deg)}}@keyframes hueco{50%{transform:translateY(1.2px)}}@keyframes via{to{background-position:-36px 100%}}@keyframes cruzar{from{left:-34%}to{left:104%}}
+#busCarga{order:1;position:relative;flex:none;height:88px;margin-top:16px;overflow:hidden;background:repeating-linear-gradient(90deg,var(--lime) 0 20px,transparent 20px 36px) 0 100%/36px 3px repeat-x;animation:via .5s linear infinite}
+#busCarga>div{position:absolute;left:0;bottom:5px;width:118px;will-change:left,transform}#busCarga b{display:block;margin-bottom:1px;text-align:center;font:700 19px/1 var(--rotulo);color:var(--papel);font-variant-numeric:tabular-nums}
+#busCarga svg{display:block;width:100%;height:auto;overflow:visible}#busCarga .caja{animation:hueco .42s ease-in-out infinite}#busCarga .llanta{animation:rodar .55s linear infinite}
+#track[hidden]~#busCarga{display:none}#loading.visto #busCarga b{visibility:hidden}#loading.visto #busCarga>div{animation:cruzar 3.2s linear infinite}
+@media(max-height:480px){#busCarga{height:65px;margin-top:4px}#busCarga>div{width:84px}#busCarga b{font-size:15px}}
+@media(prefers-reduced-motion:reduce){#busCarga,#busCarga *,body #portada .estudio{animation:none!important}}
+@media(max-aspect-ratio:1/1){body #loading{grid-template-rows:23vh 1fr}body #cargando{padding-top:18px}body #avance{padding:14px 0}body #track li{font-size:19px;padding-bottom:7px;padding-left:28px}#busCarga{margin-top:10px}body #status{margin-top:10px}}

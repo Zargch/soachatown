@@ -20,7 +20,11 @@ The [MIT](LICENSE) license covers our own code. Everything on this page keeps th
 
 The data was reprojected, cropped and simplified. Data derived from OpenStreetMap, in `dist/` and in `source/`, is shared under ODbL 1.0.
 
-The terrain of Soacha is an adaptation of the IGAC cartography (triangulated, smoothed and blended with the terrain around it) and is shared under CC BY-SA 4.0: `source/soacha/datos/cotas.json.gz` and, in `dist/ciudad/urbana/mdt/`, the pages from -15 to -12 by 20 to 22, `-16_20`, `-11_19`, `-11_20` and `-12_19`, and the part of `dist/ciudad/urbana/horizonte.bin` over Soacha.
+The houses, 2026 street nomenclature and neighborhood names of Soacha are adapted from the public layers of the Alcaldía Municipal de Soacha (cadastral constructions 2025, NOMENCLATURA_2026 and neighborhoods), published on ArcGIS Online without an explicit license; see `source/soacha/oficial/README.md`. No owner, valuation or registry data was downloaded. Buildings missing there come from Overture Maps and OpenStreetMap.
+
+The ground and hill colors of Soacha (`dist/ciudad/soacha_suelo*.webp`, `dist/soachaPiso.js`) contain modified Copernicus Sentinel data 2026, processed in `source/soacha/satelite.py` and `piso.py`.
+
+The terrain of Soacha is an adaptation of the IGAC cartography (triangulated, smoothed and blended with the terrain around it) and is shared under CC BY-SA 4.0: `source/soacha/datos/cotas.json.gz` and, in `dist/ciudad/urbana/mdt/`, the pages from -15 to -12 by 20 to 22, `-16_20`, `-11_19`, `-11_20` and `-12_19`, and over Altos de Cazucá the ones written by `relieve.py --altos`, and the part of `dist/ciudad/urbana/horizonte.bin` over Soacha.
 
 The road to El Charquito and the Salto del Tequendama comes from OpenStreetMap (ODbL). The IGAC cartography does not reach that stretch: its terrain starts from the SRTM relief above, and the canyon, the rock ledges and the falls were shaped by hand in `source/salto/relieve.py`. They are an approximation, not a survey.
 
