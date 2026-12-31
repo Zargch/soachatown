@@ -50,7 +50,7 @@ Third party models were reduced, split into parts and recolored for the game.
 
 Soachington City is a derivative of [Bogotown](https://github.com/juliannunezbarrero/bogotown) by Julián Núñez (MIT). It is not endorsed by the original author.
 
-Building footprints for Soacha and Sibaté: [Overture Maps Foundation](https://overturemaps.org), with data from OpenStreetMap contributors, Microsoft and Google, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Streets, places and the TransMilenio construction corridor: © OpenStreetMap contributors, ODbL 1.0.
+Building footprints for Soacha and Sibaté: [Overture Maps Foundation](https://overturemaps.org), with data from OpenStreetMap contributors, Microsoft and Google, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Streets, places and the TransMilenio construction corridor: © OpenStreetMap contributors, ODbL 1.0. Billiard halls and tejo courts: approximate locations from OpenStreetMap, Overture Maps and public lists of tejo courts; the ones marked `inventado` in `dist/juegosDatos.js`, all interiors and the people inside are fictional.
 
 Parks, courts, playgrounds, street furniture, bus routes and bus stops in Soacha are adapted from [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL 1.0) by `source/soacha/parques.py` and `source/soacha/buses.py`. Where the map has no detail, courts, furniture, stops and route paths were placed by hand or by rule and are approximate. The bus companies are fictional.
 
