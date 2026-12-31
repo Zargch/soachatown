@@ -2,6 +2,27 @@
 
 Cada versión con lo que trajo. Se juega en <https://zargch.github.io/soachatown/>.
 
+## [0.6.0](https://github.com/Zargch/soachatown/releases/tag/v0.6.0) · Parranda de barrio, drones y autoguardado
+
+31 de diciembre de 2026
+
+### Nuevo
+
+- Autoguardado: al volver a entrar sigues en el mismo punto y a la misma hora, a pie o con tu carro, y no otra vez en la casa.
+- Parrandas en los barrios: vecinos sentados con asado, sancocho en olla grande, cerveza, música y baile. Con E te brindan un plato.
+- Los puestos de comida de la plaza de Soacha ya tienen vendedores y clientes: almojábanas, garullas, masato, mantecadas y tinto.
+- Villancicos, cumbia, porro, merengue y música parrandera en el concierto y en los barrios, hechos para el juego.
+- Los drones dibujan el camaleón de Zargch Studio y «Zargch te desea un feliz 2027».
+
+### Mejoras
+
+- En el concierto unos bailan merengue en pareja y otros cantan, aplauden, saltan y brindan. La pantalla muestra la bandera de Soacha y el logo de Zargch Studio.
+
+### Arreglos
+
+- Los carros ya no hacen trancón en las vías de un solo carril ni se quedan pegados a las gradas de las casas.
+- La luz ya no cambia de golpe al entrar a los centros comerciales, restaurantes y bares.
+
 ## [0.5.0](https://github.com/Zargch/soachatown/releases/tag/v0.5.0) · Fin de año, helicóptero y policía
 
 31 de diciembre de 2026

@@ -56,4 +56,8 @@ Parks, courts, playgrounds, street furniture, bus routes and bus stops in Soacha
 
 On-board TransMilenio announcements for Soacha and the general notices (`dist/calle/tm/`): synthesized with [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox) by Resemble AI (MIT) using its built-in voice. They are fictional and do not use the voice of the real system.
 
+The festive music (`dist/musicaFiesta.js`) is synthesized in the browser; no recordings are used. "Campana sobre campana" (traditional carol), the refrain of "Tutaina" (traditional Colombian carol), "Jingle Bells" (J. Pierpont, 1857), "Silent Night" (F. X. Gruber, 1818) and "Auld Lang Syne" (traditional) are public-domain or traditional melodies arranged for this game as cumbia, porro, merengue and pasillo. "Cumbia del Varón del Sol", "La parrandera de Terreros", "Porro del Tequendama" and "Merengue de la Trece" are original pieces by Zargch Studio. Commercial songs are not included.
+
+The stage screen shows the flag of Soacha as a local reference. The event is fictional: it is neither organized nor sponsored by the Alcaldía de Soacha, whose logo is not used.
+
 The helicopters are original models built in code. The police one takes the Bell 407 of Colombia's National Police as a reference; the official crest is not reproduced. The helipad on the roof of Mercurio is fictional.
