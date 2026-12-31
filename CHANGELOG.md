@@ -2,6 +2,25 @@
 
 Cada versión con lo que trajo. Se juega en <https://zargch.github.io/soachatown/>.
 
+## [0.8.0](https://github.com/Zargch/soachatown/releases/tag/v0.8.0) · Billar, tejo y patrullas nuevas
+
+31 de diciembre de 2026
+
+### Nuevo
+
+- 26 billares por toda Soacha. Entras, escoges mesa y juegas pool, billar libre o tres bandas: solo, contra los del barrio o de a dos en el mismo aparato.
+- Seis jefes de billar, cada uno más duro que el anterior. La última es Lau Vlogs, que mientras tanto hace trucos y tiros imposibles en su mesa.
+- 27 canchas de tejo con greda, mechas y bocín: mano, mecha, embocinada y moñona. Siete rivales, y al final esperan Marco Zárate y El Diablo Fabio Culma.
+- Escuela de billar con nueve lecciones y de tejo con cinco. En el billar el profe muestra cada tiro.
+
+### Mejoras
+
+- Las patrullas de la policía tienen carrocería detallada, con vidrios, farolas, barra de luces y distintivos.
+
+### Arreglos
+
+- Menos congelones al manejar: los materiales de patrullas, buses y carros golpeados se preparan durante la carga y no cuando aparecen.
+
 ## [0.7.0](https://github.com/Zargch/soachatown/releases/tag/v0.7.0) · Ahora se llama Soachington City
 
 31 de diciembre de 2026
