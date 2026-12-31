@@ -46,9 +46,9 @@ The road to El Charquito and the Salto del Tequendama comes from OpenStreetMap (
 
 Third party models were reduced, split into parts and recolored for the game.
 
-## SoachaTown
+## Soachington City (formerly SoachaTown)
 
-SoachaTown is a derivative of [Bogotown](https://github.com/juliannunezbarrero/bogotown) by Julián Núñez (MIT). It is not endorsed by the original author.
+Soachington City is a derivative of [Bogotown](https://github.com/juliannunezbarrero/bogotown) by Julián Núñez (MIT). It is not endorsed by the original author.
 
 Building footprints for Soacha and Sibaté: [Overture Maps Foundation](https://overturemaps.org), with data from OpenStreetMap contributors, Microsoft and Google, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Streets, places and the TransMilenio construction corridor: © OpenStreetMap contributors, ODbL 1.0.
 
