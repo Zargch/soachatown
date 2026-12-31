@@ -291,3 +291,18 @@ body #barrio .puntosAtlas .pin.encargo{font-size:0}body #atlas[data-escala=ciuda
 @media(max-height:480px){#busCarga{height:65px;margin-top:4px}#busCarga>div{width:84px}#busCarga b{font-size:15px}}
 @media(prefers-reduced-motion:reduce){#busCarga,#busCarga *,body #portada .estudio{animation:none!important}}
 @media(max-aspect-ratio:1/1){body #loading{grid-template-rows:23vh 1fr}body #cargando{padding-top:18px}body #avance{padding:14px 0}body #track li{font-size:19px;padding-bottom:7px;padding-left:28px}#busCarga{margin-top:10px}body #status{margin-top:10px}}
+
+/* Reloj y clima */
+.delClima{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:14px 0 0;font:600 15px var(--rotulo)}
+.delClima label{display:flex;align-items:center;gap:8px;cursor:pointer}.delClima input{width:20px;height:20px;accent-color:var(--lime);margin:0}
+.delClima select{font:600 15px var(--rotulo);color:var(--papel);background:#1b1633;border:2px solid #ffffff2e;border-radius:4px;padding:7px 10px;min-height:40px;max-width:62vw}
+#climaHud{display:flex;align-items:center;gap:6px;margin-top:5px;font:600 13px/1.1 var(--rotulo);color:var(--papel);white-space:nowrap}
+#climaHud span{color:var(--tenue);overflow:hidden;text-overflow:ellipsis}#climaHud b{font-weight:700}
+#climaHud i{width:15px;height:15px;flex:none;border-radius:50%;background:#ffc94d;position:relative}
+#climaHud i[data-n]{background:#dfe6ff;box-shadow:inset -5px -1px 0 1px #6b74a3}
+#climaHud i[data-c=calor]{background:#ff7a2f;box-shadow:0 0 0 3px #ff7a2f55}
+#climaHud i[data-c=nublado],#climaHud i[data-c=llovizna],#climaHud i[data-c=aguacero]{border-radius:8px;height:10px;width:18px;background:#b9bfd6;box-shadow:none}
+#climaHud i[data-c=llovizna]:after,#climaHud i[data-c=aguacero]:after{content:"";position:absolute;left:3px;top:11px;width:12px;height:5px;background:repeating-linear-gradient(100deg,#6fb4ff 0 2px,#0000 2px 5px)}
+#climaHud i[data-c=aguacero]{background:#7f87a6}
+#climaHud i[data-c=niebla]{border-radius:0;background:repeating-linear-gradient(#cfd5e6 0 2px,#0000 2px 5px);box-shadow:none}
+@media(pointer:coarse),(max-width:730px){#climaHud{font-size:11px;text-shadow:0 1px 4px #000;margin-top:3px}#climaHud i{transform:scale(.8);margin-right:-2px}}

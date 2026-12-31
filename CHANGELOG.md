@@ -1,0 +1,90 @@
+# Cambios de SoachaTown
+
+Cada versión con lo que trajo. Se juega en <https://zargch.github.io/soachatown/>.
+
+## [0.5.0](https://github.com/Zargch/soachatown/releases/tag/v0.5.0) · Fin de año, helicóptero y policía
+
+31 de diciembre de 2026
+
+### Nuevo
+
+- Helicóptero para volar por toda Soacha: espera en la azotea del Centro Comercial Mercurio. Trae cabina con altímetro, velocímetro, brújula, horizonte artificial, variómetro y revoluciones del rotor.
+- Fiesta de fin de año en los parques: tarima, orquesta, pólvora, drones, árbol de Navidad y gente bailando. Sale del 7 de diciembre al 7 de enero.
+- Día, noche y clima: sol, nubes, llovizna, aguacero, neblina y, rara vez, inundaciones.
+- Se puede trabajar de policía: patrullar, perseguir ladrones, arrestarlos y llevarlos a la estación.
+- 52 apartamentos en venta por toda Soacha.
+- Las gasolineras arreglan el carro y la moto.
+- Supermercados Ara, Carulla, Farmatodo y Dollarcity, y las plazas de Compartir.
+
+### Mapa
+
+- Más Compartir, Parque Campestre, Colmena II, Nuevo Horizonte II y Cazucá, con nombres de conjuntos y colegios, y las obras del hospital y la universidad en Terreros.
+
+### Mejoras
+
+- El helicóptero de la policía es ahora un Bell 407 como los «Halcón» de verdad, con reflector, inclinación y sonido.
+- Nueva voz en los avisos de TransMilenio, y letreros de cada estación solo con las rutas que pasan.
+- Al quedar herido, uno sale en el centro médico más cercano.
+
+## [0.4.0](https://github.com/Zargch/soachatown/releases/tag/v0.4.0) · El mapa oficial de 2026
+
+30 de diciembre de 2026
+
+### Nuevo
+
+- El mapa muestra lo más cercano: comida, hospitales, gasolineras, tiendas y más.
+
+### Mapa
+
+- Casas, direcciones y barrios con los datos públicos de la Alcaldía de Soacha y el IGAC; cerros con su forma y su color.
+- Ciudad Verde y los demás conjuntos con su nombre.
+
+### Mejoras
+
+- TransMilenio con las rutas G45, S45, B46 y S46, y ya da la vuelta en Bosa sin trabarse.
+- Sensibilidad de la cámara ajustable e inversión de ejes en celular.
+- La carga muestra una buseta de Soacha con el porcentaje.
+
+## [0.3.0](https://github.com/Zargch/soachatown/releases/tag/v0.3.0) · Cámara más alta al conducir
+
+30 de diciembre de 2026
+
+### Nuevo
+
+- Logo de Zargch Studio en el juego y en la página.
+
+### Mejoras
+
+- La cámara va más arriba y deja ver la vía.
+
+## [0.2.1](https://github.com/Zargch/soachatown/releases/tag/v0.2.1) · La ciudad alcanza a cargar en las persecuciones
+
+30 de diciembre de 2026
+
+### Mejoras
+
+- Imagen y descripción al compartir el enlace.
+
+### Arreglos
+
+- A toda velocidad ya no aparecen huecos: primero se arman las cuadras que vienen.
+
+## [0.2.0](https://github.com/Zargch/soachatown/releases/tag/v0.2.0) · Barrios nuevos, misiones, GPS y tutorial
+
+30 de diciembre de 2026
+
+### Nuevo
+
+- 42 misiones, tutorial, GPS, bomberos, ambulancias y vehículos propios.
+
+### Mapa
+
+- Ciudad Latina, Ciudadela Sucre, Conviva y el resto de Cazucá.
+
+## [0.1.0](https://github.com/Zargch/soachatown/releases/tag/v0.1.0) · Primera beta
+
+29 de diciembre de 2026
+
+### Nuevo
+
+- Soacha y Sibaté en 3D en el navegador: a pie, en carro, en buseta o en TransMilenio, hasta el Salto del Tequendama.

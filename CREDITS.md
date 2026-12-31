@@ -53,3 +53,7 @@ SoachaTown is a derivative of [Bogotown](https://github.com/juliannunezbarrero/b
 Building footprints for Soacha and Sibaté: [Overture Maps Foundation](https://overturemaps.org), with data from OpenStreetMap contributors, Microsoft and Google, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Streets, places and the TransMilenio construction corridor: © OpenStreetMap contributors, ODbL 1.0.
 
 Parks, courts, playgrounds, street furniture, bus routes and bus stops in Soacha are adapted from [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL 1.0) by `source/soacha/parques.py` and `source/soacha/buses.py`. Where the map has no detail, courts, furniture, stops and route paths were placed by hand or by rule and are approximate. The bus companies are fictional.
+
+On-board TransMilenio announcements for Soacha and the general notices (`dist/calle/tm/`): synthesized with [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox) by Resemble AI (MIT) using its built-in voice. They are fictional and do not use the voice of the real system.
+
+The helicopters are original models built in code. The police one takes the Bell 407 of Colombia's National Police as a reference; the official crest is not reproduced. The helipad on the roof of Mercurio is fictional.
