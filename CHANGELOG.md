@@ -1,6 +1,15 @@
-# Cambios de SoachaTown
+# Cambios de Soachington City
 
 Cada versión con lo que trajo. Se juega en <https://zargch.github.io/soachatown/>.
+
+## [0.7.0](https://github.com/Zargch/soachatown/releases/tag/v0.7.0) · Ahora se llama Soachington City
+
+31 de diciembre de 2026
+
+### Nuevo
+
+- SoachaTown cambia de nombre: ahora es Soachington City. Las partidas guardadas siguen igual.
+- Contador a la vista, en la página y en el juego: cuántas personas juegan ahora, cuántas entraron hoy y cuántas van en total.
 
 ## [0.6.0](https://github.com/Zargch/soachatown/releases/tag/v0.6.0) · Parranda de barrio, drones y autoguardado
 
@@ -30,7 +39,7 @@ Cada versión con lo que trajo. Se juega en <https://zargch.github.io/soachatown
 ### Nuevo
 
 - Helicóptero para volar por toda Soacha: espera en la azotea del Centro Comercial Mercurio. Trae cabina con altímetro, velocímetro, brújula, horizonte artificial, variómetro y revoluciones del rotor.
-- Fiesta de fin de año en los parques: tarima, orquesta, pólvora, drones, árbol de Navidad y gente bailando. Sale del 7 de diciembre al 7 de enero.
+- Fiesta de fin de año en los parques: tarima, orquesta, pólvora, drones, árbol de Navidad y gente bailando. La fiesta sale el 31 de diciembre y el 1 de enero; las luces, del 7 de diciembre al 7 de enero.
 - Día, noche y clima: sol, nubes, llovizna, aguacero, neblina y, rara vez, inundaciones.
 - Se puede trabajar de policía: patrullar, perseguir ladrones, arrestarlos y llevarlos a la estación.
 - 52 apartamentos en venta por toda Soacha.

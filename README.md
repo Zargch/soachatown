@@ -1,6 +1,8 @@
-<p align="center"><a href="https://zargch.github.io/soachatown/"><img src="portada-og.jpg" alt="SoachaTown: el parque principal de Soacha en 3D" width="820"></a></p>
+<p align="center"><a href="https://zargch.github.io/soachatown/"><img src="portada-og.jpg" alt="Soachington City: el parque principal de Soacha en 3D" width="820"></a></p>
 
-# SoachaTown
+# Soachington City
+
+Antes se llamaba SoachaTown.
 
 Soacha y Sibaté en 3D, en el navegador: a pie, en carro, en buseta, en TransMilenio o en helicóptero. Gratis, sin cuenta y sin instalar nada.
 
