@@ -2,6 +2,32 @@
 
 Cada versión con lo que trajo. Se juega en <https://zargch.github.io/soachatown/>.
 
+## [0.9.0](https://github.com/Zargch/soachatown/releases/tag/v0.9.0) · Boliranas, estadio, piques y maquinitas
+
+1 de enero de 2027
+
+### Nuevo
+
+- Boliranas por toda Soacha: seis bolas por turno, la boca de la rana paga 500 y el molino 300. Seis rivales, hasta llegar al Sapo Mayor.
+- En las canchas de los parques puedes patear y tapar penaltis o jugar un picadito de cinco contra cinco.
+- El estadio tiene partidos casi todos los días: la gente llega, llena las gradas, celebra los goles y se va al final.
+- Copa Varón del Sol: escoges uno de ocho equipos de barrio y juegas siete fechas, semifinal y final.
+- Piques en siete pistas, de Ciudad Verde a la vía a Sibaté, contra seis rivales y con apuesta. A veces alguien llama a la policía.
+- Colectivos rojos de Compartir a la Clínica San Rafael por toda la Autopista Sur, con modelo propio. También puedes manejarlos: el oficio de chofer de ruta, paradero por paradero.
+- Ciclovía una vez por semana, el domingo del juego de 7 a. m. a 2 p. m., por la Carrera 7 y Ciudad Verde. Los buses cogen desvío.
+- Maquinitas en billares y boliranas: Marcianos del Salto, de naves, y Pelea en la Trece, de puños. Al final de la pelea espera Zargch, el que hizo el juego. Casi nadie le gana.
+
+### Mejoras
+
+- Se acabaron las fiestas: el parque principal vuelve a ser el de todos los días, sin tarima, asados ni adornos.
+
+### Arreglos
+
+- Al correr o manejar ya no queda la estela fantasma detrás de las personas y los carros.
+- En el pool, meter la bola correcta ya no aparece como falta al cambiar de turno.
+- En celular, lo que dice Lau Vlogs en su mesa cambia con cada truco.
+- El primer rayón de tu carro y el primer lanzamiento del tejo ya no traban el juego.
+
 ## [0.8.0](https://github.com/Zargch/soachatown/releases/tag/v0.8.0) · Billar, tejo y patrullas nuevas
 
 31 de diciembre de 2026

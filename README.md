@@ -13,7 +13,7 @@ Soacha y Sibaté en 3D, en el navegador: a pie, en carro, en buseta, en TransMil
 - Las calles, las lomas y las casas de Soacha, hechas con mapas abiertos y datos públicos, hasta el Salto del Tequendama.
 - 42 misiones, trabajos, turnos de policía, apartamentos para comprar, hambre, hospitales y persecuciones.
 - Buses de Soacha, TransMilenio (G45, S45, B46 y S46) y un helicóptero en la azotea de Mercurio.
-- Día, noche, lluvia y fiesta de fin de año.
+- Día, noche, lluvia, ciclovía los domingos y partidos en el estadio.
 
 ## Controles
 
